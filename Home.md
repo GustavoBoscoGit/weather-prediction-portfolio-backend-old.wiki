@@ -1,5 +1,3 @@
-# Sistema de previsão de tempo utilizando PWA e machine learning
-
 ## Objetivo
 
 O principal objetivo é criar um sistema de previsão de tempo, utilizando tecnologias fornecer informações meteorológicas precisas e relevantes. Integrando React JS com PWA (Progressive Web App), C#, e Python, oferecendo uma experiência de usuário excepcional em plataformas web, desktop e mobile.
