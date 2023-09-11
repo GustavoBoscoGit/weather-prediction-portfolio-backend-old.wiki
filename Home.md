@@ -4,76 +4,171 @@ O principal objetivo é criar um sistema de previsão de tempo, utilizando tecno
 
 O foco principal do sistema é apresentar aos usuários previsões meteorológicas baseadas em dados históricos confiáveis. Combinando esses dados, o sistema calculará previsões para elementos críticos como temperatura, umidade, velocidade do ar e a probabilidade de precipitação. A abordagem inclusiva de PWA garante que as previsões estejam disponíveis em qualquer lugar, a qualquer momento, proporcionando uma experiência de uso perfeita, independentemente do dispositivo escolhido.
 
+A previsão do tempo será feita para a cidade de Florianópolis, com base em dados históricos retirados do INMET.
+
+## O Projeto
+
+* Quem é o cliente?
+
+Qualquer pessoa interessada em visualizar a previsão do tempo.
+
+* Quais os problemas ou oportunidades temos para resolver?
+
+Visualização da previsão do tempo de forma offline, simples e multiplataforma.
+
+* Qual o benefício claro que o cliente pode ter?
+
+Visualização da previsão do tempo de forma offline, também podendo acessar o sistema de qualquer dispositivo.
+
+* Qual a necessidade e desejo do cliente?
+
+O cliente precisa ver qual é a previsão do tempo e deseja ver qual é a previsão do tempo dos próximos cinco dias.
+
+* Como será a experiência do cliente nesse novo serviço?
+
+Será uma experiência simples, onde todas as informações referente a previsão do tempo serão apresentadas de forma simples e clara para o cliente.
+
+## Metodologia
+
+* Você aplicou FDD, Agile, Kanban?
+
+A metodologia aplicada será a Agile, com o uso de sprints e kanban para organização e monitoramento das tasks.
+
+* Como vc organizou o trabalho?
+
+O trabalho será organizado em sprints de duas semanas, onde um novo pacote será entregue no final de cada sprint. Para organização dos épicos, histórias e tarefas será utilizado um backlog e o processo no kanban será separado em quatro etapas: To Do, In Progress, Review e Done.
+
+## Casos de Uso
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/2f0713cb-3074-400d-9812-69307ec37f76">
+</p>
+
+## Requisitos
+
+* Requisitos Funcionais
+  * Realizar a previsão do tempo
+  * Apresentar a previsão do tempo do dia
+  * Apresentar a previsão do tempo da semana
+
+* Requisitos não Funcionais 
+  * Sistema disponível para Web, Mobile e Desktop
+  * Uso offline
+
+## Modelagem
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/17552c0f-57c5-4845-91fb-16010576331a">
+</p>
+
+## Pacotes do Feature Driven Development (FDD)
+
+* Como vc organizou os requisitos do projeto? 
+
+Os requisitos do projeto foram organizados em histórias de usuário e dentro dessas histórias foram criadas features.
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/eb3eda65-c0a4-4c63-97c5-e7d95ed54063">
+</p>
+
+* Quais foram os requisitos em cada um dos pacotes que vc organizou no trello (ou equivalente)?
+
+As entregas dos pacotes serão feitas em sprints, onde dentro do backlog eu seleciono quais as tasks serão entregues e inicio a sprint.
+
+<p align="center">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/f05716ec-92a8-4d13-837c-91e3d140c54c">
+</p>
+
+## Tecnologias Aplicadas
+
+Liste todas as tecnologias que forma aplicadas no projeto:
+* Linguagens
+  * C#
+  * React JS
+  * Python
+* Banco de Dados
+  * MySQL
+* Ferramentas
+  * Jira
+  * GitHub
+  * Vercel
+  * AWS
+* bibliotecas 
+
+## Cronograma Futuro
+
+Detalhamento das datas importantes do projeto e da entrega dos pacotes 
+
 ## Escopo
 
 1. Coleta de Dados:
-    - Coleta de dados meteorológicos históricos de fontes confiáveis.
+    * Coleta de dados meteorológicos históricos de fontes confiáveis.
 
 2. Pré-processamento e Análise:
-    - Desenvolvimento de algoritmos para pré-processar os dados coletados, incluindo limpeza e normalização.
-    - Implementação de técnicas de análise estatística para identificar padrões e tendências nos dados.
+    * Desenvolvimento de algoritmos para pré-processar os dados coletados, incluindo limpeza e normalização.
+    * Implementação de técnicas de análise estatística para identificar padrões e tendências nos dados.
 
 3. Modelagem e Previsão:
-    - Desenvolvimento de modelos de previsão baseados em aprendizado de máquina.
-    - Treinamento dos modelos utilizando dados históricos para prever elementos meteorológicos como temperatura, umidade, velocidade do ar e probabilidade de precipitação.
+    * Desenvolvimento de modelos de previsão baseados em aprendizado de máquina.
+    * Treinamento dos modelos utilizando dados históricos para prever elementos meteorológicos como temperatura, umidade, velocidade do ar e probabilidade de precipitação.
 
 4. Design de Interface:
-    - Criação de um layout intuitivo e atraente para a interface do usuário, focado na apresentação clara das informações meteorológicas.
+    * Criação de um layout intuitivo e atraente para a interface do usuário, focado na apresentação clara das informações meteorológicas.
 
 5. Desenvolvimento:
-    - Desenvolvimento das telas criadas.
-    - Desenvolvimento das APIs para o back-end.
+    * Desenvolvimento das telas criadas.
+    * Desenvolvimento das APIs para o back-end.
 
 6. Qualidade:
-    - Implementação de testes unitários no back-end.
-    - Implementação de testes E2E no front-end.
-    - Realização de testes manuais em todas as plataformas para garantir o funcionamento correto do sistema.
-    - Validação das previsões geradas comparando-as com dados reais e outras fontes confiáveis.
-    - Analise de qualidade de código com SonarQube.
+    * Implementação de testes unitários no back-end.
+    * Implementação de testes E2E no front-end.
+    * Realização de testes manuais em todas as plataformas para garantir o funcionamento correto do sistema.
+    * Validação das previsões geradas comparando-as com dados reais e outras fontes confiáveis.
+    * Analise de qualidade de código com SonarQube.
 
 7. CI/CD:
-    - Implementação de Continuous Integration e Continous Delivery.
+    * Implementação de Continuous Integration e Continous Delivery.
   
 8. Obeservabilidade: 
-    - Aplicação de softwares para monitoramento.
+    * Aplicação de softwares para monitoramento.
 
 ## Contexto
 
-O Sistema de Previsão de Tempo Multiplataforma é uma solução de software inovadora desenvolvida para fornecer informações meteorológicas precisas e acessíveis a usuários em várias plataformas.
+Desenvolver o sistema como um Progressive Web App, possibilitará que o usuário escolha em qual plataforma ele irá usar sistema, podendo ser web, desktop ou mobile, assim, podendo ter acesso a previsão do tempo de qualquer plataforma, onde o principal beneficio seria utilizar o sistema de forma offline, pois o PWA armazena o cache da aplicação, portanto, acessar o sistema pelo celular ou desktop conectado a internet fará com que o sistema armazene o cache, e quando estiver offline, o usuário terá a possibilidade de ver a previsão completa. Poderá ser utilizado por qualquer perfil de usuário, de forma simples e rápida, onde com poucos cliques poderá ver qual é a previsão do dia e da semana.
 
 ## Restrições
-- Custo para manter o sistema em publicado.
+* Custo para manter o sistema em publicado.
 
 ## Trade-offs
 
-- Portabilidade
+* Portabilidade
 A escolha de desenvolver o sistema como um Progressive Web App (PWA) pode resultar em maior portabilidade em comparação com aplicativos nativos.
 
-- Funcionalidade
+* Funcionalidade
 Buscar oferecer uma ampla gama de recursos de previsão meteorológica pode resultar em um sistema complexo. Isso pode afetar a experiência do usuário, tornando a interface mais densa e potencialmente confusa. Aplicar uma interface mais simples irá melhorar a experiência do usuário e também facilitará o uso.
 
-- Usabilidade
+* Usabilidade
 Priorizar a usabilidade pode levar a uma interface de usuário mais limpa e intuitiva. No entanto, a simplificação excessiva pode levar à redução da profundidade das informações apresentadas. Como por exemplo: Não apresentar gráficos.
 
-- Confiabilidade
+* Confiabilidade
 Para garantir a confiabilidade das previsões, é necessário incorporar algoritmos sofisticados e dados de qualidade. Isso pode aumentar o tempo necessário para processar as previsões, impactando potencialmente a velocidade de resposta do sistema.
 
-- Eficiência
+* Eficiência
 Ao implementar algoritmos complexos para previsão meteorológica, pode haver um aumento no uso de recursos computacionais. Isso pode afetar o desempenho do sistema, causando lentidão.
 
-- Manutenibilidade
+* Manutenibilidade
 Por ser um sistema simples, a manutenabilidade dele será mínima, investindo em testes tornará a manutenção no futuro mais facil, porém dificultará o desenvolvimento inicial.
 ## C4 - Contexto
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-backend/assets/88805708/fac4eabe-b731-481f-8afe-750a3bbfce27">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/c806a05e-e9da-48e9-877f-c7977cc06a66">
 </p>
 
 
 ## C4 - Containers
 
 <p align="center">
-  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-backend/assets/88805708/d7999ce6-57eb-4a1a-8036-72539a0376e2">
+  <img src="https://github.com/GustavoBoscoGit/weather-prediction-portfolio-frontend/assets/88805708/69f722b8-39f3-489b-b4d5-0033fd5085fd">
 </p>
 
 
